@@ -17,5 +17,6 @@ _You are on the classical installation guide. You need a server, and a browser i
 1. An access to a shell console (for installation, to start the application, ...).
 
 
+# Compatibility
 
-:construction: TODO
+:construction: TODO (tested on: Node, NPM, browsers, ...)
