@@ -1,1 +1,21 @@
+_You are on the classical installation guide. You need a server, and a browser interface (on a computer, a tablet, a mobile phone...)_
+
+
+# Hardware prerequisites
+
+1. A local network (private Wifi, cable network, ...),
+1. A (small) server that will remain ON (a Raspberry Pi2 for example) and accessible through your local network (It is highly recommended that your server is not accessible from the outside of your local network: security is not yet implemented),
+1. A browser (Chrome browser recommended) installed on your favorite device and having access to your local network.
+1. Your domotics stuff if you want to :)
+
+
+# Software prerequisites
+
+1. NodeJS, version >= 7, installed on the server. Available via your favorite package manager (Apt-get, Homebrew, ...), or [on the NodeJS website](https://nodejs.org/en/),
+1. NPM manager (often installed with NodeJS), version >= 3.10, installed on the server,
+1. A good Internet connection during installation process,
+1. An access to a shell console (for installation, to start the application, ...).
+
+
+
 :construction: TODO
