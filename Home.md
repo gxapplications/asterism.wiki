@@ -13,7 +13,7 @@ _Extensible & dynamic dashboard platform. Made in NodeJS, React and Materialize 
 
 # Want to use _asterism_ in domotics?
 
-[Please go to the asterism-for-domotics project](https://github.com/gxapplications/asterism-for-domotics) If you just want to install _asterism_ to use it in domotics, this is for you.
+:clapper: [Please go to the asterism-for-domotics project](https://github.com/gxapplications/asterism-for-domotics) If you just want to install _asterism_ to use it in domotics, this is for you.
 
 
 # Developer documentation
