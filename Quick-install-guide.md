@@ -1,6 +1,6 @@
 **_You are on the classical installation guide to install a vanilla asterism. You need a server, and a browser interface (on a computer, a tablet, a mobile phone...)_**
 
-(If you are an end user that need to install _asterism_ for domotics, please go to the asterism-for-domotics project here: https://github.com/gxapplications/asterism). The vanilla _asterism_ is the nude kernel, with no domotics feature inside.
+(If you are an end user that need to install _asterism_ for domotics, please go to the asterism-for-domotics project here: https://github.com/gxapplications/asterism-for-domotics). The vanilla _asterism_ is the nude kernel, with no domotics feature inside.
 
 # Hardware prerequisites
 
