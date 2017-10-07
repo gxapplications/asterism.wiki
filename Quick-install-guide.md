@@ -7,7 +7,6 @@
 1. A local network (private Wifi, cable network, ...),
 1. A (small) server that will remain ON (a Raspberry Pi2 for example) and accessible through your local network (It is highly recommended that your server is not accessible from the outside of your local network: security is not yet implemented),
 1. A browser (Chrome browser recommended) installed on your favorite device and having access to your local network.
-1. Your domotics stuff if you want to :)
 
 
 # Software prerequisites
