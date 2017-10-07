@@ -1,5 +1,6 @@
-_You are on the classical installation guide. You need a server, and a browser interface (on a computer, a tablet, a mobile phone...)_
+**_You are on the classical installation guide to install a vanilla asterism. You need a server, and a browser interface (on a computer, a tablet, a mobile phone...)_**
 
+(If you are an end user that need to install _asterism_ for domotics, please go to the asterism-for-domotics project here: https://github.com/gxapplications/asterism). The vanilla _asterism_ is the nude kernel, with no domotics feature inside.
 
 # Hardware prerequisites
 
@@ -11,6 +12,7 @@ _You are on the classical installation guide. You need a server, and a browser i
 
 # Software prerequisites
 
+1. Git... obviously,
 1. NodeJS, version >= 7, installed on the server. Available via your favorite package manager (Apt-get, Homebrew, ...), or [on the NodeJS website](https://nodejs.org/en/),
 1. NPM manager (often installed with NodeJS), version >= 3.10, installed on the server,
 1. A good Internet connection during installation process,
