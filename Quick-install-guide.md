@@ -12,7 +12,7 @@
 # Software prerequisites
 
 1. Git... obviously,
-1. NodeJS, version >= 7, installed on the server. Available via your favorite package manager (Apt-get, Homebrew, ...), or [on the NodeJS website](https://nodejs.org/en/),
+1. NodeJS, version >= 7.0.0, installed on the server. Available via your favorite package manager (Apt-get, Homebrew, ...), or [on the NodeJS website](https://nodejs.org/en/),
 1. NPM manager (often installed with NodeJS), version >= 3.10, installed on the server,
 1. A good Internet connection during installation process,
 1. An access to a shell console (for installation, to start the application, ...).
