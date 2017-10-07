@@ -18,7 +18,7 @@ _Extensible & dynamic dashboard platform. Made in NodeJS, React and Materialize 
 
 # Developer documentation
 
-:wrench: [The technical and developer documentation is here.](https://github.com/gxapplications/asterism/wiki/Developer-documentation) If you want to install and develop on the platform, this is for you.
+:wrench: [The technical and developer documentation is here.](https://github.com/gxapplications/asterism/wiki/Developer-documentation) If you want to install and develop on the platform (like a new plugin?), this is for you.
 
 
 # License
