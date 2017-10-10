@@ -15,7 +15,7 @@
 
 # API
 
-:construction: TODO
+[A JSDoc is available for common classes/utilities](https://gxapplications.github.io/asterism-plugin-library/asterism-plugin-library/1.0.1/index.html)
 
 
 # Recommendations
