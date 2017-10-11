@@ -49,7 +49,7 @@ Run it from <asterism-plugin-...>, not from asterism! The start script will in f
 Now you have a working application, reachable from http://localhost:8090 by default.
 The source of _asterism-plugin-template_ contains many examples, so you can test them on the interface.
 
-Look the JSDoc behind to understand main entities that should be provided through your plugin.
+Look after the JSDoc below to understand main entities that should be provided through your plugin.
 
 
 # API
