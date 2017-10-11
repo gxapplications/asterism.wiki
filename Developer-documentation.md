@@ -60,7 +60,7 @@ Look after the JSDoc below to understand main entities that should be provided t
 # Recommendations
 
 Even though the started server is a nodemon watching for changes in the files, some modifications will be hot-reloaded in the interface, but there is some files that cannot be hot-reloaded:
-- some low level files (lib/index.js, lib/item-factory.jsx, lib/settings.jsx, etc...) need a server restart after each modification. These are the first files you will need to modify, but once your plugin is well declared, you should not change them very often.
+- some first level files (lib/index.js, lib/item-factory.jsx, lib/settings.jsx) need a server restart after each modification. These are the first files you will need to modify, but once your plugin is well declared, you should not change them very often.
 - each change to lib/index.js (manifest) induce the need to run again 'npm dist' and to restart server.
 
 :construction: TODO (do and do not)
