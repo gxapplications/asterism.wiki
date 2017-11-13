@@ -18,7 +18,7 @@ git clone https://www.github.com/gxapplications/asterism
 ```
 cd asterism
 npm install
-npm run gen:cert
+HOST=<your host name> npm run gen:cert
 ```
 This can take a while and a lot of space...
 
