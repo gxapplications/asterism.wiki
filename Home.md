@@ -7,8 +7,9 @@ _Extensible & dynamic dashboard platform. Made in NodeJS, React and Materialize 
 
 # Prerequisites
 
-- A private server remaining ON to run the background application, reachable in a protected network area only,
-- One or more clients to display and control the dashboard via a browser (tablet, computer, mobile phone...).
+- A private server remaining ON to run the background application (Linux like), reachable in a protected network area only,
+- One or more clients to display and control the dashboard via a Chrome browser (tablet, computer, mobile phone...).
+- Server part is not compatible with Microsoft Windows OS. Web part is compatible with Google Chrome & Chromium only.
 
 
 # Want to use _asterism_ in domotics?
