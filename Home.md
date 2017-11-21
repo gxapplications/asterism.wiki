@@ -25,6 +25,3 @@ _Extensible & dynamic dashboard platform. Made in NodeJS, React and Materialize 
 # License
 
 Due to main use of the wonderful [Gridifier.io](http://gridifier.io/) component, this application is licensed under [Creative Commons Attribution Non Commercial Share Alike 4.0](https://github.com/gxapplications/asterism/blob/master/LICENSE.md).
-
-
-:construction: jsdoc for public classes (/plugins/*.jsx?) that will be auto generated in gh-pages branch
