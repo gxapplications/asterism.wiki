@@ -20,4 +20,6 @@
 
 # Compatibility
 
-:construction: TODO (tested on: Node, NPM, browsers, ...)
+- Tested & developped with NodeJS versions: 7.10.1, 8.1.3
+- Compatible from NodeJS v7.x, through Babel & Webpack to support EcmaScript 2017 syntax
+- Tested and compatible only with Google Chrome. Can be used under Chromium, but Speech & voice Recognition won't work.
