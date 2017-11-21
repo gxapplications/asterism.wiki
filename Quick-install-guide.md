@@ -16,6 +16,7 @@
 1. NPM manager (often installed with NodeJS), version >= 3.10, installed on the server,
 1. A good Internet connection during installation process,
 1. An access to a shell console (for installation, to start the application, ...).
+1. OpenSSL software is optional, to work in HTTPS with auto-signed certificates.
 
 
 # Compatibility
