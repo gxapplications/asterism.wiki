@@ -55,7 +55,7 @@ Look after the JSDoc below to understand main entities that should be provided t
 
 # API
 
-[A JSDoc is available for common classes/utilities](https://gxapplications.github.io/asterism-plugin-library/asterism-plugin-library/1.0.1/index.html)
+[A JSDoc is available for common classes/utilities](https://gxapplications.github.io/asterism-plugin-library/asterism-plugin-library/1.12.0/index.html)
 
 
 # Recommendations
